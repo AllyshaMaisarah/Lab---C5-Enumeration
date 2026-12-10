@@ -12,7 +12,7 @@
 
 ### Challenge 1 - NetBIOS Enumeration
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture1.png)
 
 **Output:** Displays the local Ethernet adapter (Node IpAddress: [10.0.2.15], Scope Id: []) followed by Host not found
 
@@ -22,7 +22,7 @@
 
 ### Challenge 2 — Fast Nmap Scan
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture2.png)
 
 **Output open ports:** Host is up (0.0081s latency), 82 TCP ports are filtered, and 18 TCP ports are open: 21 (ftp), 22 (ssh), 23 (telnet), 25 (smtp), 53 (domain), 80 (http), 111 (rpcbind), 139 (netbios-ssn), 445 (microsoft-ds), 513 (login), 514 (shell), 2049 (nfs), 2121 (ccproxy-ftp), 3306 (mysql), 5432 (postgresql), 5900 (vnc), 6000 (X11), and 8009 (ajp13)
 
@@ -32,9 +32,9 @@
 
 ### Challenge 3 — DNS Records
 
-![Alt text](path/to/image.png)
-![Alt text](path/to/image.png)
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture3.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture4.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture5.png)
 
 **Output:** 
 nslookup resolves testphp.vulnweb.com to 44.228.249.3 via local DNS server 192.168.0.1.
@@ -47,7 +47,7 @@ dig mx returns no MX answer records, showing the SOA authority record for vulnwe
 
 ### Challenge 5 — TTL OS Fingerprinting
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture6.png)
 
 **Output:** Continuous ICMP echo replies from 192.168.0.31 with ttl=64 and round-trip times ranging roughly from 0.98 ms to 22.1 ms.
 
@@ -57,7 +57,7 @@ dig mx returns no MX answer records, showing the SOA authority record for vulnwe
 
 ### Challenge 7 — SMTP VRFY / EXPN
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture7.png)
 
 **Output:** Connects to port 25 and receives 220 metasploitable.localdomain ESMTP Postfix (Ubuntu). VRFY root returns 252 2.0.0 root; EXPN admin returns 502 5.5.2 Error: command not recognized, quit closes with 221 2.0.0 Bye
 
@@ -67,7 +67,7 @@ dig mx returns no MX answer records, showing the SOA authority record for vulnwe
 
 ### Challenge 9 — FTP Banner
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture8.png)
 
 **Output:** Port 21 (ftp) is open and returns banner 220 (vsFTPd 2.3.4)
 
@@ -77,7 +77,7 @@ dig mx returns no MX answer records, showing the SOA authority record for vulnwe
 
 ### Challenge 10 — Anonymous FTP Login
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture9.png)
 
 **Output:** Login succeeds (230 Login successful.) on vsFTPd 2.3.4
 
@@ -87,8 +87,8 @@ dig mx returns no MX answer records, showing the SOA authority record for vulnwe
 
 ### Challenge 11 — SMB NSE Enumeration
 
-![Alt text](path/to/image.png)
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture10.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture11.png)
 
 **Output:** 
 smb-os-discovery reports port 445/tcp open (microsoft-ds), OS Unix (Samba 3.0.20-Debian), computer/NetBIOS name metasploitable, domain localdomain, and FQDN metasploitable.localdomain.
@@ -100,7 +100,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 12 — Enum4linux
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture12.png)
 
 **Output:** Enumerates METASPLOITABLE users and groups under SID S-1-5-21-1042354039-2475377354-766472396, including Administrator, nobody, Domain Admins, Domain Users, Domain Guests, root, daemon, bin, sys, sync, and others
 
@@ -110,7 +110,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 14 — SNMP NSE
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture13.png)
 
 **Output:** Both scans report 161/udp in state open|filtered (snmp) with no snmp-processes or snmp-sysdescr script results returned
 
@@ -120,7 +120,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 16 — Version Detection
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture14.png)
 
 **Output:** Identifies open TCP ports and service versions across the host
 
@@ -130,7 +130,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 17 — OS Detection
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture15.png)
 
 **Output:** Displays a warning that OS scan results may be unreliable because no closed port was found alongside an open port (977 ports are filtered), and provides low-confidence guesses: Oracle VirtualBox (93%) and QEMU (91%)
 
@@ -140,7 +140,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 18 — Finger Enumeration
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture16.png)
 
 **Output:** finger: connect: Connection refused
 
@@ -150,7 +150,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 19 — RPC Info
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture17.png)
 
 **Output:** Lists registered RPC services via portmapper, including portmapper, status, nfs, nlockmgr, and mountd 
 
@@ -160,7 +160,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 20 — DNSSEC Enumeration
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture18.png)
 
 **Output:** Scans 192.168.0.31 and prints |_dns-nsec-enum: Can't determine domain for host 192.168.0.31; use dns-nsec-enum.domains script arg.
 
@@ -170,7 +170,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 25 — IKE Scan VPN Fingerprinting
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture19.png)
 
 **Output:** 0 returned handshake; 0 returned notify after scanning 1 host in 3.274 seconds.
 
@@ -180,7 +180,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 27 — IPv6 Discovery
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture20.png)
 
 **Output:** Host is up with 996 TCP ports filtered and 4 open TCP ports: 22 (ssh), 53 (domain), 2121 (ccproxy-ftp), and 5432 (postgresql). No OS matches for host, followed by a raw TCP/IP OS fingerprint (x86_64-pc-linux-gnu)
 
@@ -190,7 +190,7 @@ smb-enum-users enumerates accounts with RIDs (such as backup, bin, bind, daemon,
 
 ### Challenge 29 — SMTP Enumeration via Nmap
 
-![Alt text](path/to/image.png)
+![Alt text](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration/blob/015fcd865d94c791e609a5b71c035730341a1f11/images/Picture21.png)
 
 **Output:** 
 smtp-enum-users on 25/tcp reports Method RCPT returned a unhandled status code. (no users enumerated).
