@@ -3,8 +3,6 @@
 * **Name:** Allysha Maisarah Binti Zakaria
 * **ID:** 52215226181
 * **Group / Class:** L01-B01
-* **Target Machine:** BlueMoon (VulnHub)
-* **Target IP:** `192.168.0.18`
 
 ---
 
